@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WarpDrive Gateway Documentation
 
-## Getting Started
+This directory contains comprehensive documentation for the WarpDrive Gateway project.
 
-First, run the development server:
+## Documentation Index
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### [Setup Guide](SETUP.md)
+**Start here if you're new to the project**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Step-by-step installation and configuration instructions for:
+- Installing dependencies
+- Setting up environment variables
+- Running the development server
+- Troubleshooting common issues
+- Production deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### [Architecture Guide](ARCHITECTURE.md)
+**For understanding how the system works**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Deep dive into:
+- System architecture and component diagrams
+- Data flow from user input to Solana network
+- Error handling strategies
+- Observability and metrics collection
+- Security considerations
+- Testing strategy
 
-## Learn More
+### [Code Walkthrough](CODE_EXPLAINED.md)
+**For understanding the implementation**
 
-To learn more about Next.js, take a look at the following resources:
+Detailed explanation of:
+- Each file and component in the codebase
+- Key patterns and design decisions
+- How forms, validation, and state management work
+- Client-server communication
+- Metrics recording
+- Real-world code examples
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### [Visual Guide](VISUAL_GUIDE.md)
+**For visual learners**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Diagrams and visualizations showing:
+- System architecture flows
+- Transaction build and send processes
+- UI component layout
+- Data flow visualizations
+- Metrics collection lifecycle
+- State management diagrams
 
-## Deploy on Vercel
+### [Integration Guide](INTEGRATION_GUIDE.md)
+**For judges and evaluators**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Explains:
+- How Gateway integration works
+- Why Gateway solves real problems
+- Cost optimization examples
+- Production readiness features
+- Code examples for different use cases
+- Demonstrating value to stakeholders
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Quick Links
+
+- [Main README](../README.md) - Project overview and quick start
+- [Setup Guide](SETUP.md) - Installation instructions
+- [Architecture Guide](ARCHITECTURE.md) - System design
+- [Code Walkthrough](CODE_EXPLAINED.md) - Implementation details
+- [Visual Guide](VISUAL_GUIDE.md) - Diagrams and flows
+- [Integration Guide](INTEGRATION_GUIDE.md) - Gateway integration
+
+## Reading Order Recommendations
+
+**For First-Time Users:**
+1. Main README → Setup Guide → Run the app
+2. Visual Guide → Architecture Guide → Understand the system
+3. Code Walkthrough → Deep dive into implementation
+
+**For Judges/Evaluators:**
+1. Main README → Project overview
+2. Integration Guide → Gateway integration and value proposition
+3. Architecture Guide → System design quality
+
+**For Developers Contributing:**
+1. Setup Guide → Get the app running
+2. Architecture Guide → Understand the system
+3. Code Walkthrough → Implementation details
+4. Visual Guide → Reference diagrams
+
+## Need Help?
+
+- Check the [Setup Guide](SETUP.md) for installation issues
+- Review the [Main README](../README.md) for overview and features
+- See [Architecture Guide](ARCHITECTURE.md) for system understanding
+- Read [Code Walkthrough](CODE_EXPLAINED.md) for implementation details
+
